@@ -7,6 +7,7 @@ Last updated: Dec 2026
 **Weekly guides:**
 
 - [Week 1 – Cloud foundations and IAM](weeks/week-01-foundations-iam.md)
+- [Week 2 – Networking (VPC and Route 53)](weeks/week-02-networking.md)
 
 ## Exam at a glance
 
@@ -109,6 +110,8 @@ Full guide with concepts, labs and questions: [Week 1](weeks/week-01-foundations
 - **Lab:** Build a VPC by hand: 2 public and 2 private subnets across 2 AZs, IGW, NAT Gateway, route tables. Launch an instance in the private subnet and reach S3 through a gateway endpoint.
 - **Practice:** Draw the VPC from memory. 25 practice questions on networking.
 - **Checkpoint:** Trace a packet from the internet to a private instance and back, naming every hop.
+
+Full guide with concepts, labs and questions: [Week 2](weeks/week-02-networking.md)
 
 ### Week 3: Compute, load balancing and scaling
 
