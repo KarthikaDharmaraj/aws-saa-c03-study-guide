@@ -8,6 +8,11 @@ Last updated: Dec 2026
 
 - [Week 1 – Cloud foundations and IAM](weeks/week-01-foundations-iam.md)
 - [Week 2 – Networking (VPC and Route 53)](weeks/week-02-networking.md)
+- [Week 3 – Compute, load balancing and scaling](weeks/week-03-compute-scaling.md)
+
+**Interview practice:**
+
+- [Weeks 1–2 – IAM and networking (44 questions with model answers)](interview/weeks-01-02-iam-networking.md)
 
 ## Exam at a glance
 
@@ -119,6 +124,8 @@ Full guide with concepts, labs and questions: [Week 2](weeks/week-02-networking.
 - **Lab:** ALB in front of an Auto Scaling group across 2 AZs; stress the CPU and watch it scale out. Deploying a WordPress (LAMP) site on EC2 is a good extra exercise.
 - **Practice:** 30 practice questions on EC2, ELB and ASG.
 - **Checkpoint:** Given a workload, pick the purchase option and load balancer and say why.
+
+Full guide with concepts, labs and questions: [Week 3](weeks/week-03-compute-scaling.md)
 
 ### Week 4: Storage
 
